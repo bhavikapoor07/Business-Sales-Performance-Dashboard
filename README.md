@@ -1,6 +1,4 @@
-# **FUTURE_DS_01**
 An interactive Power BI dashboard designed to analyze and visualize business sales performance. This project highlights key sales metrics, trends, and patterns through clean visuals, dynamic filters, and intuitive charts helping stakeholders make data-driven decisions quickly and effectively.
-This project was completed as Task 1 of my internship at Future Interns and the objective was to transform raw e-commerce sales data into meaningful insights that support data-driven business decisions.
 
 ## 🎥 **Dashboard Walkthrough**: 
 [Click here to watch the dashboard video](https://github.com/user-attachments/assets/8b409f76-a233-4e07-9f65-cf29ae439124)
@@ -74,38 +72,6 @@ This project was completed as Task 1 of my internship at Future Interns and the 
 • Improve marketing strategies through region-wise and category-wise performance insights.
 
 • Enhance operational efficiency by evaluating shipping modes and regional sales distribution.
-
-
-## 🛠️ **Skills Gained**:
-
-Through this task, I strengthened my skills in:
-
-• Data Cleaning & Transformation
-
-• Power BI Dashboard Design
-
-• KPI Creation
-
-• Time Series & Trend Analysis
-
-• Business Storytelling with Data
-
-• Converting raw data into actionable insights
-
-
-## 🌱 **Key Learnings**:
-
-• Learned how to convert raw business data into meaningful insights
-
-• Improved understanding of KPI creation and trend analysis
-
-• Gained hands-on experience in designing interactive Power BI dashboards
-
-• Developed a business-focused mindset while analyzing data
-
-## 🏆 **Acknowledgement**:
-
-I am grateful to Future Interns for this wonderful opportunity and their trust. This internship helped me in gaining hands-on experience by working on real life projects and enhancing my skills. 
 
 ## 🔗 **Contact Information**:
 
